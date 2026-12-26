@@ -13,3 +13,6 @@ Desktop.ini
 # Editor temporary files
 *.swp
 *.tmp
+
+# Wally Packages
+Packages
