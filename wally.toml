@@ -1,0 +1,9 @@
+[package]
+name = "jamil/ssa"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+greentea = "corecii/greentea@0.4.11"
+fusion = "elttob/fusion@0.3.0"

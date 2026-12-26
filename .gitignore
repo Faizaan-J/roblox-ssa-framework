@@ -1,0 +1,15 @@
+# Rojo generated files
+sourcemap.json
+build.rbxl
+build.rbxlx
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+
+# Editor temporary files
+*.swp
+*.tmp
